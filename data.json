@@ -18840,10 +18840,6 @@
     "freq": "daily",
     "h": [
      [
-      "2025-10-29",
-      2.6224
-     ],
-     [
       "2025-10-30",
       2.6304
      ],
@@ -19861,7 +19857,7 @@
      ],
      [
       "2026-08-21",
-      3.251
+      3.2485
      ],
      [
       "2026-08-22",
@@ -20208,16 +20204,8 @@
       3.2594
      ],
      [
-      "2026-11-27",
-      3.2664
-     ],
-     [
       "2026-11-28",
       3.2663
-     ],
-     [
-      "2026-11-30",
-      3.2561
      ],
      [
       "2026-12-01",
@@ -20230,6 +20218,10 @@
      [
       "2026-12-03",
       3.2914
+     ],
+     [
+      "2026-12-04",
+      3.2257
      ]
     ]
    },
@@ -20242,10 +20234,6 @@
     "url": "https://www.cnbc.com/quotes/FR10Y-FR",
     "freq": "daily",
     "h": [
-     [
-      "2025-10-29",
-      3.4065
-     ],
      [
       "2025-10-30",
       3.4099
@@ -21276,7 +21264,7 @@
      ],
      [
       "2026-08-21",
-      4.1136
+      4.1177
      ],
      [
       "2026-08-22",
@@ -21639,8 +21627,16 @@
       4.7294
      ],
      [
+      "2026-12-02",
+      4.5826
+     ],
+     [
       "2026-12-03",
       4.6042
+     ],
+     [
+      "2026-12-04",
+      4.5346
      ]
     ]
    },
@@ -21653,14 +21649,6 @@
     "url": "https://www.cnbc.com/quotes/IT10Y-IT",
     "freq": "daily",
     "h": [
-     [
-      "2025-10-28",
-      3.3969
-     ],
-     [
-      "2025-10-29",
-      3.3844
-     ],
      [
       "2025-10-30",
       3.3943
@@ -22666,12 +22654,8 @@
       4.072
      ],
      [
-      "2026-08-20",
-      4.0758
-     ],
-     [
       "2026-08-21",
-      4.0841
+      4.0776
      ],
      [
       "2026-08-22",
@@ -23022,12 +23006,16 @@
       4.2732
      ],
      [
-      "2026-12-01",
-      4.3716
-     ],
-     [
       "2026-12-02",
       4.3113
+     ],
+     [
+      "2026-12-03",
+      4.3184
+     ],
+     [
+      "2026-12-04",
+      4.2357
      ]
     ]
    },
@@ -23865,6 +23853,10 @@
       1.706
      ],
      [
+      "2026-08-12",
+      1.703
+     ],
+     [
       "2026-08-13",
       1.696
      ],
@@ -24037,6 +24029,10 @@
       1.677
      ],
      [
+      "2026-10-15",
+      1.67
+     ],
+     [
       "2026-10-16",
       1.598
      ],
@@ -24071,6 +24067,10 @@
      [
       "2026-10-28",
       1.624
+     ],
+     [
+      "2026-10-29",
+      1.618
      ],
      [
       "2026-10-30",
@@ -27463,6 +27463,10 @@
      ],
      [
       "2026-12-02",
+      3.84
+     ],
+     [
+      "2026-12-03",
       3.84
      ]
     ]
@@ -52402,7 +52406,7 @@
      ],
      [
       "2026-12-04",
-      7.299
+      7.313
      ]
     ]
    },
@@ -52522,7 +52526,7 @@
      ],
      [
       "2026-12-04",
-      7.779
+      7.78
      ]
     ]
    },
@@ -53326,7 +53330,7 @@
      ],
      [
       "2026-12-04",
-      2.229
+      2.243
      ]
     ]
    },
@@ -54239,6 +54243,10 @@
       -2.994
      ],
      [
+      "2026-08-12",
+      -2.977
+     ],
+     [
       "2026-08-13",
       -2.934
      ],
@@ -54387,6 +54395,10 @@
       -3.513
      ],
      [
+      "2026-10-15",
+      -3.43
+     ],
+     [
       "2026-10-16",
       -3.492
      ],
@@ -54421,6 +54433,10 @@
      [
       "2026-10-28",
       -3.426
+     ],
+     [
+      "2026-10-29",
+      -3.362
      ],
      [
       "2026-10-30",
@@ -54561,7 +54577,7 @@
    ]
   },
   "failed": [],
-  "updated_et": "2026-12-04 05:31 ET"
+  "updated_et": "2026-12-04 14:36 ET"
  },
  "vol": {
   "items": [
@@ -69816,10 +69832,6 @@
       75.03
      ],
      [
-      "2026-07-15",
-      68.48
-     ],
-     [
       "2026-07-16",
       68.16
      ],
@@ -69888,12 +69900,12 @@
       72.03
      ],
      [
-      "2026-08-10",
-      75.46
-     ],
-     [
       "2026-08-11",
       77.92
+     ],
+     [
+      "2026-08-12",
+      72.09
      ],
      [
       "2026-08-13",
@@ -69994,6 +70006,10 @@
      [
       "2026-09-17",
       76.22
+     ],
+     [
+      "2026-09-18",
+      80.64
      ],
      [
       "2026-09-21",
@@ -70124,10 +70140,6 @@
       93.88
      ],
      [
-      "2026-11-05",
-      97.92
-     ],
-     [
       "2026-11-06",
       92.77
      ],
@@ -70184,16 +70196,8 @@
       95.3
      ],
      [
-      "2026-11-30",
-      94.37
-     ],
-     [
       "2026-12-01",
       90.55
-     ],
-     [
-      "2026-12-02",
-      89.43
      ],
      [
       "2026-12-03",
@@ -72437,7 +72441,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/BTC/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-04 05:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-04 14:00 ET",
     "h": [
      [
       "2025-10-30",
@@ -74041,7 +74045,7 @@
      ],
      [
       "2026-12-04",
-      81.12
+      80.49
      ]
     ]
    },
@@ -76629,7 +76633,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/ETH/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-04 05:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-04 14:00 ET",
     "h": [
      [
       "2025-10-30",
@@ -78233,7 +78237,7 @@
      ],
      [
       "2026-12-04",
-      79.09
+      75.83
      ]
     ]
    },
@@ -81959,7 +81963,7 @@
    }
   ],
   "failed": [],
-  "updated_et": "2026-12-04 05:31 ET"
+  "updated_et": "2026-12-04 14:36 ET"
  },
  "indexes": {
   "items": [
@@ -83075,8 +83079,13 @@
      [
       "2026-12-03",
       7405.98
+     ],
+     [
+      "2026-12-04",
+      7306.38
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "dji",
@@ -84190,8 +84199,13 @@
      [
       "2026-12-03",
       51156.87
+     ],
+     [
+      "2026-12-04",
+      50877.07
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "ixic",
@@ -85305,8 +85319,13 @@
      [
       "2026-12-03",
       24773.019
+     ],
+     [
+      "2026-12-04",
+      24226.194
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "ndx",
@@ -86420,8 +86439,13 @@
      [
       "2026-12-03",
       27610.993
+     ],
+     [
+      "2026-12-04",
+      26998.72
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "rut",
@@ -87534,9 +87558,14 @@
      ],
      [
       "2026-12-03",
-      2778.697
+      2778.6965
+     ],
+     [
+      "2026-12-04",
+      2775.932
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "mid",
@@ -88650,8 +88679,13 @@
      [
       "2026-12-03",
       3692.72
+     ],
+     [
+      "2026-12-04",
+      3676.77
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "spxew",
@@ -89765,8 +89799,13 @@
      [
       "2026-12-03",
       8896.39
+     ],
+     [
+      "2026-12-04",
+      8886.2
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "nifty",
@@ -89777,10 +89816,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.NSEI",
     "h": [
-     [
-      "2025-10-29",
-      26053.9
-     ],
      [
       "2025-10-30",
       25877.85
@@ -90869,8 +90904,7 @@
       "2026-12-04",
       25698.9
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "sensex",
@@ -94214,7 +94248,7 @@
      ],
      [
       "2026-12-04",
-      6214.24
+      6201.54
      ]
     ],
     "live": "2026-12-04"
@@ -94937,10 +94971,6 @@
       25147.03
      ],
      [
-      "2026-07-15",
-      24999.53
-     ],
-     [
       "2026-07-16",
       24915.49
      ],
@@ -95346,7 +95376,7 @@
      ],
      [
       "2026-12-04",
-      25886.94
+      25917.05
      ]
     ],
     "live": "2026-12-04"
@@ -96478,7 +96508,7 @@
      ],
      [
       "2026-12-04",
-      10981.57
+      10976.26
      ]
     ],
     "live": "2026-12-04"
@@ -97618,7 +97648,7 @@
      ],
      [
       "2026-12-04",
-      8374.36
+      8347.4
      ]
     ],
     "live": "2026-12-04"
@@ -98770,7 +98800,7 @@
      ],
      [
       "2026-12-04",
-      19581.9
+      19466.3
      ]
     ],
     "live": "2026-12-04"
@@ -99902,7 +99932,7 @@
      ],
      [
       "2026-12-04",
-      49936.83
+      49893.28
      ]
     ],
     "live": "2026-12-04"
@@ -101022,7 +101052,7 @@
      ],
      [
       "2026-12-04",
-      15195.59
+      15175.42
      ]
     ],
     "live": "2026-12-04"
@@ -101036,10 +101066,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.N225",
     "h": [
-     [
-      "2025-10-29",
-      51307.65
-     ],
      [
       "2025-10-30",
       51325.61
@@ -102104,8 +102130,7 @@
       "2026-12-04",
       59944.73
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "topix",
@@ -102116,10 +102141,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.TOPX",
     "h": [
-     [
-      "2025-10-29",
-      3278.24
-     ],
      [
       "2025-10-30",
       3300.79
@@ -103184,8 +103205,7 @@
       "2026-12-04",
       3916.37
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "hsi",
@@ -104296,10 +104316,6 @@
     "url": "https://www.cnbc.com/quotes/.SSEC",
     "h": [
      [
-      "2025-10-29",
-      4016.331
-     ],
-     [
       "2025-10-30",
       3986.9008
      ],
@@ -105371,8 +105387,7 @@
       "2026-12-04",
       3618.689
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "csi",
@@ -106467,10 +106482,6 @@
     "url": "https://www.cnbc.com/quotes/.KS11",
     "h": [
      [
-      "2025-10-29",
-      4081.15
-     ],
-     [
       "2025-10-30",
       4086.89
      ],
@@ -107550,8 +107561,7 @@
       "2026-12-04",
       5241.55
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "asx",
@@ -107562,10 +107572,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.AXJO",
     "h": [
-     [
-      "2025-10-29",
-      8926.2
-     ],
      [
       "2025-10-30",
       8885.5
@@ -108686,8 +108692,7 @@
       "2026-12-04",
       9161.9
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "twii",
@@ -108698,10 +108703,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.TWII",
     "h": [
-     [
-      "2025-10-29",
-      28294.74
-     ],
      [
       "2025-10-30",
       28287.53
@@ -109770,8 +109771,7 @@
       "2026-12-04",
       40963.46
      ]
-    ],
-    "live": "2026-12-04"
+    ]
    },
    {
     "key": "tsx",
@@ -110889,8 +110889,13 @@
      [
       "2026-12-03",
       35471.63
+     ],
+     [
+      "2026-12-04",
+      35476.54
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "bvsp",
@@ -111988,8 +111993,13 @@
      [
       "2026-12-03",
       170703.08
+     ],
+     [
+      "2026-12-04",
+      170846.76
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "mxx",
@@ -113103,8 +113113,13 @@
      [
       "2026-12-03",
       71732.46
+     ],
+     [
+      "2026-12-04",
+      71807.5
      ]
-    ]
+    ],
+    "live": "2026-12-04"
    },
    {
     "key": "spy",
@@ -120885,7 +120900,7 @@
    }
   ],
   "failed": [],
-  "updated_et": "2026-12-04 05:31 ET"
+  "updated_et": "2026-12-04 14:36 ET"
  },
  "calendar": {
   "start": "2026-12-01",
@@ -120906,7 +120921,7 @@
     "name": "Marvell Technology, Inc.",
     "time": "",
     "eps_est": "$0.79",
-    "cap": 135171351000,
+    "cap": 141784138000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/mrvl/earnings"
    },
@@ -120917,7 +120932,7 @@
     "name": "Salesforce, Inc.",
     "time": "",
     "eps_est": "$2.41",
-    "cap": 158320509000,
+    "cap": 150510240000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/crm/earnings"
    },
@@ -120928,20 +120943,9 @@
     "name": "Bank Of Montreal",
     "time": "",
     "eps_est": "$2.66",
-    "cap": 113263477000,
+    "cap": 111348736000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/bmo/earnings"
-   },
-   {
-    "date": "2026-12-02",
-    "type": "earnings",
-    "title": "SNOW",
-    "name": "Snowflake Inc.",
-    "time": "",
-    "eps_est": "($0.32)",
-    "cap": 105399001000,
-    "tier": "",
-    "url": "https://www.nasdaq.com/market-activity/stocks/snow/earnings"
    },
    {
     "date": "2026-12-02",
@@ -120950,9 +120954,20 @@
     "name": "Bank of Nova Scotia (The)",
     "time": "",
     "eps_est": "$1.54",
-    "cap": 103153164000,
+    "cap": 101683315000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/bns/earnings"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "earnings",
+    "title": "SNOW",
+    "name": "Snowflake Inc.",
+    "time": "",
+    "eps_est": "($0.32)",
+    "cap": 100057604000,
+    "tier": "",
+    "url": "https://www.nasdaq.com/market-activity/stocks/snow/earnings"
    },
    {
     "date": "2026-12-03",
@@ -120967,9 +120982,9 @@
     "type": "earnings",
     "title": "RY",
     "name": "Royal Bank Of Canada",
-    "time": "BMO",
+    "time": "",
     "eps_est": "$2.94",
-    "cap": 260831789000,
+    "cap": 259479962000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/ry/earnings"
    },
@@ -120978,9 +120993,9 @@
     "type": "earnings",
     "title": "TD",
     "name": "Toronto Dominion Bank (The)",
-    "time": "BMO",
+    "time": "",
     "eps_est": "$1.76",
-    "cap": 191584944000,
+    "cap": 183623959000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/td/earnings"
    },
@@ -120999,7 +121014,7 @@
     "name": "Football Manager SPAC Inc.",
     "time": "",
     "price": "10.00",
-    "size": "$115,000,000",
+    "size": "$80,000,000",
     "url": "https://www.nasdaq.com/market-activity/ipos/overview?dealId=1401430-119311"
    },
    {
@@ -121009,7 +121024,7 @@
     "name": "BHP Group Limited",
     "time": "",
     "eps_est": "",
-    "cap": 189398548000,
+    "cap": 192212287000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/bhp/earnings",
     "analyst": {
@@ -121037,7 +121052,7 @@
     "name": "Broadcom Inc.",
     "time": "AMC",
     "eps_est": "$3.45",
-    "cap": 1624752650000,
+    "cap": 1642510550000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/avgo/earnings",
     "analyst": {
@@ -121077,8 +121092,8 @@
     "title": "COST",
     "name": "Costco Wholesale Corporation",
     "time": "AMC",
-    "eps_est": "$4.89",
-    "cap": 483139486000,
+    "eps_est": "$4.88",
+    "cap": 485341856000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/cost/earnings",
     "analyst": {
@@ -121100,7 +121115,7 @@
     "name": "Oracle Corporation",
     "time": "AMC",
     "eps_est": "$1.56",
-    "cap": 324114252000,
+    "cap": 325626135000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/orcl/earnings",
     "analyst": {
@@ -121146,7 +121161,7 @@
     "name": "Micron Technology, Inc.",
     "time": "AMC",
     "eps_est": "$37.95",
-    "cap": 815024180000,
+    "cap": 862135260000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/mu/earnings",
     "analyst": {
@@ -121168,7 +121183,7 @@
     "name": "Accenture plc",
     "time": "BMO",
     "eps_est": "$3.90",
-    "cap": 157437411000,
+    "cap": 166980092000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/acn/earnings",
     "analyst": {
@@ -121190,7 +121205,7 @@
     "name": "Nike, Inc.",
     "time": "AMC",
     "eps_est": "$0.34",
-    "cap": 52669051000,
+    "cap": 53575090000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/nke/earnings",
     "analyst": {
@@ -121250,24 +121265,13 @@
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
    },
    {
-    "date": "2027-01-12",
-    "type": "earnings",
-    "title": "BNY",
-    "name": "The Bank Of New York Mellon Corporation ",
-    "time": "",
-    "eps_est": "$2.37",
-    "cap": 101183742000,
-    "tier": "",
-    "url": "https://www.nasdaq.com/market-activity/stocks/bny/earnings"
-   },
-   {
     "date": "2027-01-13",
     "type": "earnings",
     "title": "WFC",
     "name": "Wells Fargo & Company",
     "time": "",
     "eps_est": "$1.88",
-    "cap": 245731459000,
+    "cap": 243329991000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/wfc/earnings"
    },
@@ -121278,7 +121282,7 @@
     "name": "Citigroup Inc.",
     "time": "",
     "eps_est": "$2.39",
-    "cap": 197250187000,
+    "cap": 194684617000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/c/earnings"
    },
@@ -121289,7 +121293,7 @@
     "name": "J P Morgan Chase & Co",
     "time": "BMO",
     "eps_est": "$5.94",
-    "cap": 863338630000,
+    "cap": 852211660000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/jpm/earnings"
    },
@@ -121300,7 +121304,7 @@
     "name": "Bank of America Corporation",
     "time": "BMO",
     "eps_est": "$1.13",
-    "cap": 334660141000,
+    "cap": 327690912000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/bac/earnings"
    },
@@ -121311,7 +121315,7 @@
     "name": "HDFC Bank Limited",
     "time": "",
     "eps_est": "$0.41",
-    "cap": 146134385000,
+    "cap": 143517499000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/hdb/earnings"
    },
@@ -121322,7 +121326,7 @@
     "name": "ICICI Bank Limited",
     "time": "",
     "eps_est": "$0.43",
-    "cap": 133679301000,
+    "cap": 131244859000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/ibn/earnings"
    },
@@ -121333,7 +121337,7 @@
     "name": "Space Exploration Technologies Corp.",
     "time": "",
     "eps_est": "$0.31",
-    "cap": 1899583370000,
+    "cap": 1884236810000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/spcx/earnings"
    },
@@ -121344,7 +121348,7 @@
     "name": "Netflix, Inc.",
     "time": "",
     "eps_est": "$0.67",
-    "cap": 247200825000,
+    "cap": 245476164000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/nflx/earnings"
    },
@@ -121355,7 +121359,7 @@
     "name": "Johnson & Johnson",
     "time": "",
     "eps_est": "$2.91",
-    "cap": 644027710000,
+    "cap": 636444670000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/jnj/earnings"
    },
@@ -121366,7 +121370,7 @@
     "name": "The Charles Schwab Corporation",
     "time": "",
     "eps_est": "$1.72",
-    "cap": 159414075000,
+    "cap": 156255470000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/schw/earnings"
    },
@@ -121377,7 +121381,7 @@
     "name": "Prologis, Inc.",
     "time": "",
     "eps_est": "$1.55",
-    "cap": 121656156000,
+    "cap": 121608634000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/pld/earnings"
    },
@@ -121388,7 +121392,7 @@
     "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
     "time": "",
     "eps_est": "$5.17",
-    "cap": 1922170620000,
+    "cap": 1950385180000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/tsm/earnings"
    },
@@ -121398,8 +121402,8 @@
     "title": "MS",
     "name": "Morgan Stanley",
     "time": "",
-    "eps_est": "$2.93",
-    "cap": 273546346000,
+    "eps_est": "$2.92",
+    "cap": 271887450000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/ms/earnings"
    },
@@ -121409,8 +121413,8 @@
     "title": "GS",
     "name": "The Goldman Sachs Group, Inc.",
     "time": "",
-    "eps_est": "$15.55",
-    "cap": 244289667000,
+    "eps_est": "$15.53",
+    "cap": 243026330000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/gs/earnings"
    },
@@ -121421,7 +121425,7 @@
     "name": "BlackRock, Inc.",
     "time": "",
     "eps_est": "$15.53",
-    "cap": 180306330000,
+    "cap": 178877907000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/blk/earnings"
    },
@@ -121432,7 +121436,7 @@
     "name": "UnitedHealth Group Incorporated",
     "time": "",
     "eps_est": "$2.28",
-    "cap": 321896120000,
+    "cap": 325229314000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/unh/earnings"
    },
@@ -121443,7 +121447,7 @@
     "name": "RTX Corporation",
     "time": "",
     "eps_est": "$1.82",
-    "cap": 274962022000,
+    "cap": 277296546000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/rtx/earnings"
    },
@@ -121454,7 +121458,7 @@
     "name": "Texas Instruments Incorporated",
     "time": "",
     "eps_est": "$2.61",
-    "cap": 260287480000,
+    "cap": 269224149000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/txn/earnings"
    },
@@ -121465,7 +121469,7 @@
     "name": "NextEra Energy, Inc.",
     "time": "",
     "eps_est": "$0.59",
-    "cap": 183451353000,
+    "cap": 183388439000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/nee/earnings"
    },
@@ -121476,7 +121480,7 @@
     "name": "Union Pacific Corporation",
     "time": "",
     "eps_est": "$3.31",
-    "cap": 180378763000,
+    "cap": 179439862000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/unp/earnings"
    },
@@ -121487,7 +121491,7 @@
     "name": "Boeing Company (The)",
     "time": "",
     "eps_est": "($0.47)",
-    "cap": 137014591000,
+    "cap": 137545531000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/ba/earnings"
    },
@@ -121498,7 +121502,7 @@
     "name": "Seagate Technology Holdings PLC",
     "time": "",
     "eps_est": "$8.97",
-    "cap": 132543996000,
+    "cap": 133533401000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/stx/earnings"
    },
@@ -121509,7 +121513,7 @@
     "name": "United Parcel Service, Inc.",
     "time": "",
     "eps_est": "$2.77",
-    "cap": 100269031000,
+    "cap": 101435548000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/ups/earnings"
    },
@@ -121520,7 +121524,7 @@
     "name": "General Motors Company",
     "time": "",
     "eps_est": "$2.48",
-    "cap": 69052957000,
+    "cap": 68816765000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/gm/earnings"
    },
@@ -121539,7 +121543,7 @@
     "name": "Microsoft Corporation",
     "time": "",
     "eps_est": "$4.86",
-    "cap": 3538878730000,
+    "cap": 3468849840000,
     "tier": "mag7",
     "url": "https://www.nasdaq.com/market-activity/stocks/msft/earnings"
    },
@@ -121550,7 +121554,7 @@
     "name": "Tesla, Inc. ",
     "time": "",
     "eps_est": "$0.24",
-    "cap": 1678301460000,
+    "cap": 1678973470000,
     "tier": "mag7",
     "url": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings"
    },
@@ -121561,7 +121565,7 @@
     "name": "Meta Platforms, Inc.",
     "time": "",
     "eps_est": "$8.14",
-    "cap": 1652098730000,
+    "cap": 1604067000000,
     "tier": "mag7",
     "url": "https://www.nasdaq.com/market-activity/stocks/meta/earnings"
    },
@@ -121572,7 +121576,7 @@
     "name": "ASML Holding N.V.",
     "time": "",
     "eps_est": "$17.08",
-    "cap": 505456001000,
+    "cap": 527336145000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/asml/earnings"
    },
@@ -121583,7 +121587,7 @@
     "name": "Lam Research Corporation",
     "time": "",
     "eps_est": "$2.34",
-    "cap": 248722440000,
+    "cap": 263500136000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/lrcx/earnings"
    },
@@ -121594,7 +121598,7 @@
     "name": "International Business Machines Corporation",
     "time": "",
     "eps_est": "$4.63",
-    "cap": 238794228000,
+    "cap": 259596337000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/ibm/earnings"
    },
@@ -121605,7 +121609,7 @@
     "name": "GE Vernova Inc.",
     "time": "",
     "eps_est": "$6.89",
-    "cap": 216844632000,
+    "cap": 222696636000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/gev/earnings"
    },
@@ -121616,7 +121620,7 @@
     "name": "Amphenol Corporation",
     "time": "",
     "eps_est": "$0.82",
-    "cap": 202133717000,
+    "cap": 202676961000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/aph/earnings"
    },
@@ -121627,7 +121631,7 @@
     "name": "Danaher Corporation",
     "time": "",
     "eps_est": "$2.49",
-    "cap": 160883425000,
+    "cap": 160672367000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/dhr/earnings"
    },
@@ -121638,7 +121642,7 @@
     "name": "AT&T Inc.",
     "time": "BMO",
     "eps_est": "$0.53",
-    "cap": 155275706000,
+    "cap": 154197885000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/t/earnings"
    },
@@ -121649,7 +121653,7 @@
     "name": "Progressive Corporation (The)",
     "time": "",
     "eps_est": "$4.05",
-    "cap": 132888306000,
+    "cap": 132308943000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/pgr/earnings"
    },
@@ -121660,7 +121664,7 @@
     "name": "Southern Copper Corporation",
     "time": "",
     "eps_est": "$2.17",
-    "cap": 127183430000,
+    "cap": 128610370000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/scco/earnings"
    },
@@ -121671,7 +121675,7 @@
     "name": "Starbucks Corporation",
     "time": "",
     "eps_est": "$0.75",
-    "cap": 125422404000,
+    "cap": 124726944000,
     "tier": "key",
     "url": "https://www.nasdaq.com/market-activity/stocks/sbux/earnings"
    },
@@ -121682,9 +121686,20 @@
     "name": "Automatic Data Processing, Inc.",
     "time": "",
     "eps_est": "$2.91",
-    "cap": 125201900000,
+    "cap": 124432122000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/adp/earnings"
+   },
+   {
+    "date": "2027-01-27",
+    "type": "earnings",
+    "title": "GLW",
+    "name": "Corning Incorporated",
+    "time": "",
+    "eps_est": "$0.98",
+    "cap": 103049413000,
+    "tier": "",
+    "url": "https://www.nasdaq.com/market-activity/stocks/glw/earnings"
    },
    {
     "date": "2027-01-27",
@@ -121693,13 +121708,79 @@
     "name": "General Dynamics Corporation",
     "time": "",
     "eps_est": "$4.51",
-    "cap": 100382704000,
+    "cap": 101109604000,
     "tier": "",
     "url": "https://www.nasdaq.com/market-activity/stocks/gd/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "PG",
+    "name": "Procter & Gamble Company (The)",
+    "time": "",
+    "eps_est": "$1.81",
+    "cap": 405959705000,
+    "tier": "key",
+    "url": "https://www.nasdaq.com/market-activity/stocks/pg/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "GE",
+    "name": "GE Aerospace",
+    "time": "",
+    "eps_est": "$2.03",
+    "cap": 350864310000,
+    "tier": "key",
+    "url": "https://www.nasdaq.com/market-activity/stocks/ge/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "INTC",
+    "name": "Intel Corporation",
+    "time": "",
+    "eps_est": "$0.15",
+    "cap": 335163916000,
+    "tier": "key",
+    "url": "https://www.nasdaq.com/market-activity/stocks/intc/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "ABT",
+    "name": "Abbott Laboratories",
+    "time": "",
+    "eps_est": "$1.64",
+    "cap": 176848552000,
+    "tier": "",
+    "url": "https://www.nasdaq.com/market-activity/stocks/abt/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "ISRG",
+    "name": "Intuitive Surgical, Inc.",
+    "time": "",
+    "eps_est": "$2.47",
+    "cap": 145243718000,
+    "tier": "",
+    "url": "https://www.nasdaq.com/market-activity/stocks/isrg/earnings"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "earnings",
+    "title": "COF",
+    "name": "Capital One Financial Corporation",
+    "time": "",
+    "eps_est": "$4.95",
+    "cap": 107951137000,
+    "tier": "",
+    "url": "https://www.nasdaq.com/market-activity/stocks/cof/earnings"
    }
   ],
   "notes": [
-   "Nasdaq earnings calendar failed for 2 day(s)"
+   "Nasdaq earnings calendar failed for 1 day(s)"
   ],
   "sources": [
    "FRED release calendar (BLS, BEA, Census, DOL, UMich release dates)",
@@ -121715,8 +121796,8 @@
     "name": "Football Manager SPAC Inc.",
     "exchange": "NASDAQ Global",
     "price": "10.00",
-    "shares": "10,000,000",
-    "size": "$115,000,000",
+    "shares": "8,000,000",
+    "size": "$80,000,000",
     "deal": "1401430-119311"
    }
   ],
@@ -121730,8 +121811,8 @@
     "shares": "6,200,000",
     "size": "$62,000,000",
     "deal": "1409384-119879",
-    "last": 10.26,
-    "last_time": "Dec 4, 2026 5:25 AM ET"
+    "last": 10.5001,
+    "last_time": "Dec 4, 2026 2:35 PM ET"
    }
   ],
   "filed": [
@@ -121739,7 +121820,7 @@
     "date": "2026-12-02",
     "ticker": "FFM",
     "name": "Fairmount Biotech Opportunities Corp.",
-    "size": "$75,000,000",
+    "size": "$75,000,000.00",
     "deal": "1412515-120127"
    },
    {
@@ -121907,9 +121988,9 @@
   ],
   "source": "https://www.marketbeat.com/ratings/",
   "note": "All actions for stocks with market cap >= $100B; upgrades, downgrades and initiations for >= $10B (caps from Nasdaq).",
-  "updated_et": "2026-12-04 05:31 ET"
+  "updated_et": "2026-12-04 14:35 ET"
  },
- "updated_et": "2026-12-04 05:31 ET",
+ "updated_et": "2026-12-04 14:36 ET",
  "indicators": [
   {
    "key": "cpi",
@@ -122078,13 +122159,12 @@
    "unit": "%",
    "group": "Labor",
    "decimals": 1,
-   "latest": 4.1,
-   "date": "2026-10-01",
-   "prior": 4.2,
-   "prior_date": "2026-09-01",
+   "latest": 4.0,
+   "date": "2026-11-01",
+   "prior": 4.1,
+   "prior_date": "2026-10-01",
    "change": -0.1,
    "spark": [
-    3.7,
     3.8,
     3.7,
     3.9,
@@ -122118,7 +122198,8 @@
     4.1,
     4.1,
     4.2,
-    4.1
+    4.1,
+    4.0
    ],
    "source": "https://fred.stlouisfed.org/series/UNRATE"
   },
@@ -122129,13 +122210,12 @@
    "unit": "K",
    "group": "Labor",
    "decimals": 0,
-   "latest": 165.0,
-   "date": "2026-10-01",
-   "prior": 60.0,
-   "prior_date": "2026-09-01",
-   "change": 105.0,
+   "latest": -6.0,
+   "date": "2026-11-01",
+   "prior": 144.0,
+   "prior_date": "2026-10-01",
+   "change": -150.0,
    "spark": [
-    127.0,
     154.0,
     175.0,
     206.0,
@@ -122169,8 +122249,9 @@
     31.0,
     -10.0,
     186.0,
-    60.0,
-    165.0
+    3.0,
+    144.0,
+    -6.0
    ],
    "source": "https://fred.stlouisfed.org/series/PAYEMS"
   },
@@ -123098,7 +123179,7 @@
     3.75,
     4.0
    ],
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": "https://fred.stlouisfed.org/series/DFEDTARU"
   }
  ],
