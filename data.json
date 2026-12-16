@@ -123280,16 +123280,16 @@
    "source": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "forecast": {
     "source": "Fannie Mae ESR Housing Forecast",
-    "published": "2026-10-12",
-    "url": "https://www.fanniemae.com/media/58256/display",
+    "published": "2026-12-09",
+    "url": "https://www.fanniemae.com/media/58686/display",
     "points": [
      {
       "period": "Q4 2026",
-      "value": 7.4
+      "value": 7.2
      },
      {
       "period": "Q1 2027",
-      "value": 7.5
+      "value": 7.2
      }
     ]
    }
