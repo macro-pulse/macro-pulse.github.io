@@ -5545,9 +5545,12 @@
      [
       "2026-12-16",
       4.71
+     ],
+     [
+      "2026-12-17",
+      4.81
      ]
-    ],
-    "stale": true
+    ]
    },
    {
     "key": "us5Y",
@@ -11113,10 +11116,6 @@
     "freq": "daily",
     "h": [
      [
-      "2025-11-12",
-      0.52
-     ],
-     [
       "2025-11-13",
       0.53
      ],
@@ -12211,9 +12210,12 @@
      [
       "2026-12-17",
       0.18
+     ],
+     [
+      "2026-12-18",
+      0.17
      ]
-    ],
-    "stale": true
+    ]
    },
    {
     "key": "s3m10",
@@ -13324,7 +13326,8 @@
       "2026-12-18",
       0.56
      ]
-    ]
+    ],
+    "stale": true
    },
    {
     "key": "tips5",
@@ -18871,7 +18874,8 @@
       "2026-12-18",
       2.14
      ]
-    ]
+    ],
+    "stale": true
    },
    {
     "key": "de10",
@@ -18882,10 +18886,6 @@
     "url": "https://www.cnbc.com/quotes/DE10Y-DE",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-13",
-      2.6873
-     ],
      [
       "2025-11-14",
       2.7172
@@ -19851,8 +19851,12 @@
       3.2627
      ],
      [
+      "2026-08-20",
+      3.2553
+     ],
+     [
       "2026-08-21",
-      3.2485
+      3.2513
      ],
      [
       "2026-08-22",
@@ -20199,8 +20203,16 @@
       3.2594
      ],
      [
+      "2026-11-27",
+      3.2664
+     ],
+     [
       "2026-11-28",
       3.2663
+     ],
+     [
+      "2026-11-30",
+      3.2561
      ],
      [
       "2026-12-01",
@@ -20211,16 +20223,20 @@
       3.3115
      ],
      [
-      "2026-12-03",
-      3.2914
-     ],
-     [
       "2026-12-04",
       3.2257
      ],
      [
       "2026-12-05",
       3.2345
+     ],
+     [
+      "2026-12-07",
+      3.218
+     ],
+     [
+      "2026-12-08",
+      3.1772
      ],
      [
       "2026-12-09",
@@ -20257,6 +20273,10 @@
      [
       "2026-12-18",
       3.1784
+     ],
+     [
+      "2026-12-19",
+      3.1737
      ]
     ]
    },
@@ -20269,10 +20289,6 @@
     "url": "https://www.cnbc.com/quotes/FR10Y-FR",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-13",
-      3.415
-     ],
      [
       "2025-11-14",
       3.456
@@ -21250,8 +21266,12 @@
       4.11
      ],
      [
+      "2026-08-20",
+      4.1165
+     ],
+     [
       "2026-08-21",
-      4.1136
+      4.1201
      ],
      [
       "2026-08-22",
@@ -21598,24 +21618,12 @@
       4.7437
      ],
      [
-      "2026-11-27",
-      4.7037
-     ],
-     [
       "2026-11-28",
       4.7093
      ],
      [
-      "2026-11-30",
-      4.6354
-     ],
-     [
-      "2026-12-01",
-      4.7294
-     ],
-     [
-      "2026-12-03",
-      4.6042
+      "2026-12-02",
+      4.5826
      ],
      [
       "2026-12-04",
@@ -21628,10 +21636,6 @@
      [
       "2026-12-07",
       4.4722
-     ],
-     [
-      "2026-12-08",
-      4.4579
      ],
      [
       "2026-12-09",
@@ -21668,6 +21672,10 @@
      [
       "2026-12-18",
       4.5242
+     ],
+     [
+      "2026-12-19",
+      4.5172
      ]
     ]
    },
@@ -21680,10 +21688,6 @@
     "url": "https://www.cnbc.com/quotes/IT10Y-IT",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-13",
-      3.4193
-     ],
      [
       "2025-11-14",
       3.4653
@@ -23035,6 +23039,10 @@
      [
       "2026-12-18",
       4.1964
+     ],
+     [
+      "2026-12-19",
+      4.1907
      ]
     ]
    },
@@ -23828,6 +23836,10 @@
       1.706
      ],
      [
+      "2026-08-12",
+      1.703
+     ],
+     [
       "2026-08-13",
       1.696
      ],
@@ -24000,6 +24012,10 @@
       1.677
      ],
      [
+      "2026-10-15",
+      1.67
+     ],
+     [
       "2026-10-16",
       1.598
      ],
@@ -24034,6 +24050,10 @@
      [
       "2026-10-28",
       1.624
+     ],
+     [
+      "2026-10-29",
+      1.618
      ],
      [
       "2026-10-30",
@@ -24186,10 +24206,6 @@
     "url": "https://www.bankofengland.co.uk/boeapps/database/",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-14",
-      4.5733
-     ],
      [
       "2025-11-17",
       4.5321
@@ -26380,10 +26396,6 @@
     "url": "https://www.bankofcanada.ca/rates/interest-rates/",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-14",
-      3.22
-     ],
      [
       "2025-11-17",
       3.23
@@ -50062,6 +50074,10 @@
     "tenor": "2Y",
     "h": [
      [
+      "2025-11-12",
+      1.451
+     ],
+     [
       "2025-11-13",
       1.449
      ],
@@ -50834,10 +50850,6 @@
       1.25
      ],
      [
-      "2026-08-12",
-      1.243
-     ],
-     [
       "2026-08-13",
       1.24
      ],
@@ -51196,10 +51208,6 @@
      [
       "2026-12-17",
       1.101
-     ],
-     [
-      "2026-12-18",
-      1.104
      ]
     ]
    },
@@ -54381,6 +54389,10 @@
       -2.994
      ],
      [
+      "2026-08-12",
+      -2.977
+     ],
+     [
       "2026-08-13",
       -2.934
      ],
@@ -54529,6 +54541,10 @@
       -3.513
      ],
      [
+      "2026-10-15",
+      -3.43
+     ],
+     [
       "2026-10-16",
       -3.492
      ],
@@ -54563,6 +54579,10 @@
      [
       "2026-10-28",
       -3.426
+     ],
+     [
+      "2026-10-29",
+      -3.362
      ],
      [
       "2026-10-30",
@@ -54750,14 +54770,14 @@
    "US 1M Treasury: HTTP Error 403: Forbidden (showing last saved data)",
    "US 6M Treasury: HTTP Error 403: Forbidden (showing last saved data)",
    "US 1Y Treasury: HTTP Error 403: Forbidden (showing last saved data)",
-   "US 2Y Treasury: HTTP Error 403: Forbidden (showing last saved data)",
    "US 7Y Treasury: HTTP Error 403: Forbidden (showing last saved data)",
    "US 20Y Treasury: HTTP Error 403: Forbidden (showing last saved data)",
-   "2s10s spread (10Y \u2212 2Y): HTTP Error 403: Forbidden (showing last saved data)",
+   "3m10y spread (10Y \u2212 3M): HTTP Error 403: Forbidden (showing last saved data)",
    "5Y TIPS real yield: HTTP Error 403: Forbidden (showing last saved data)",
    "10Y TIPS real yield: HTTP Error 403: Forbidden (showing last saved data)",
    "30Y TIPS real yield: HTTP Error 403: Forbidden (showing last saved data)",
    "5Y breakeven inflation: HTTP Error 403: Forbidden (showing last saved data)",
+   "10Y breakeven inflation: HTTP Error 403: Forbidden (showing last saved data)",
    "India 10Y G-Sec (monthly, OECD): HTTP Error 403: Forbidden (showing last saved data)",
    "SHY \u00b7 1\u20133Y Treasury: The read operation timed out (showing last saved data)",
    "IEI \u00b7 3\u20137Y Treasury: The read operation timed out (showing last saved data)",
@@ -54782,7 +54802,7 @@
    "USD/CNY: HTTP Error 403: Forbidden (showing last saved data)",
    "usm10: HTTP Error 403: Forbidden"
   ],
-  "updated_et": "2026-12-19 10:53 ET"
+  "updated_et": "2026-12-20 11:09 ET"
  },
  "vol": {
   "items": [
@@ -70077,6 +70097,10 @@
       77.92
      ],
      [
+      "2026-08-12",
+      72.09
+     ],
+     [
       "2026-08-13",
       69.23
      ],
@@ -70175,6 +70199,10 @@
      [
       "2026-09-17",
       76.22
+     ],
+     [
+      "2026-09-18",
+      80.64
      ],
      [
       "2026-09-21",
@@ -72666,12 +72694,8 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/BTC/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-19 10:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-20 11:00 ET",
     "h": [
-     [
-      "2025-11-14",
-      49.71
-     ],
      [
       "2025-11-15",
       48.5
@@ -74270,7 +74294,11 @@
      ],
      [
       "2026-12-19",
-      66.2
+      66.92
+     ],
+     [
+      "2026-12-20",
+      69.87
      ]
     ]
    },
@@ -74282,12 +74310,8 @@
     "unit": "",
     "src": "computed from Coinbase daily closes (UTC)",
     "url": "https://exchange.coinbase.com/trade/BTC-USD",
-    "freq": "daily UTC closes \u00b7 latest close 2026-12-18 19:00 ET",
+    "freq": "daily UTC closes \u00b7 latest close 2026-12-19 19:00 ET",
     "h": [
-     [
-      "2026-02-03",
-      45.89
-     ],
      [
       "2026-02-04",
       45.51
@@ -75559,6 +75583,10 @@
      [
       "2026-12-18",
       85.5
+     ],
+     [
+      "2026-12-19",
+      86.57
      ]
     ]
    },
@@ -75572,10 +75600,6 @@
     "url": "https://www.deribit.com/statistics/BTC/volatility-index",
     "freq": "daily, computed",
     "h": [
-     [
-      "2026-02-03",
-      5.85
-     ],
      [
       "2026-02-04",
       7.96
@@ -76847,6 +76871,10 @@
      [
       "2026-12-18",
       -19.92
+     ],
+     [
+      "2026-12-19",
+      -19.65
      ]
     ]
    },
@@ -76858,12 +76886,8 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/ETH/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-19 10:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-20 11:00 ET",
     "h": [
-     [
-      "2025-11-14",
-      77.94
-     ],
      [
       "2025-11-15",
       75.56
@@ -78462,7 +78486,11 @@
      ],
      [
       "2026-12-19",
-      72.17
+      72.84
+     ],
+     [
+      "2026-12-20",
+      75.82
      ]
     ]
    },
@@ -78474,12 +78502,8 @@
     "unit": "",
     "src": "computed from Coinbase daily closes (UTC)",
     "url": "https://exchange.coinbase.com/trade/ETH-USD",
-    "freq": "daily UTC closes \u00b7 latest close 2026-12-18 19:00 ET",
+    "freq": "daily UTC closes \u00b7 latest close 2026-12-19 19:00 ET",
     "h": [
-     [
-      "2026-02-03",
-      73.43
-     ],
      [
       "2026-02-04",
       72.81
@@ -79751,6 +79775,10 @@
      [
       "2026-12-18",
       79.84
+     ],
+     [
+      "2026-12-19",
+      80.82
      ]
     ]
    },
@@ -79764,10 +79792,6 @@
     "url": "https://www.deribit.com/statistics/ETH/volatility-index",
     "freq": "daily, computed",
     "h": [
-     [
-      "2026-02-03",
-      -1.17
-     ],
      [
       "2026-02-04",
       5.21
@@ -81039,6 +81063,10 @@
      [
       "2026-12-18",
       -8.79
+     ],
+     [
+      "2026-12-19",
+      -7.98
      ]
     ]
    },
@@ -81052,10 +81080,6 @@
     "url": "https://www.cboe.com/us/indices/dashboard/VIX/",
     "freq": "US trading days, computed",
     "h": [
-     [
-      "2025-11-14",
-      2.507
-     ],
      [
       "2025-11-17",
       2.262
@@ -82188,7 +82212,7 @@
    }
   ],
   "failed": [],
-  "updated_et": "2026-12-19 10:53 ET"
+  "updated_et": "2026-12-20 11:09 ET"
  },
  "indexes": {
   "items": [
@@ -95117,10 +95141,6 @@
      [
       "2026-07-14",
       25147.03
-     ],
-     [
-      "2026-07-15",
-      24999.53
      ],
      [
       "2026-07-16",
@@ -113282,15 +113302,15 @@
    }
   ],
   "failed": [
-   "ACWI: The read operation timed out",
    "DIA: The read operation timed out",
-   "EEM: The read operation timed out",
+   "QQQ: The read operation timed out",
+   "IWM: The read operation timed out",
    "SPY: The read operation timed out",
    "URTH: The read operation timed out",
-   "IWM: The read operation timed out",
-   "QQQ: The read operation timed out"
+   "ACWI: The read operation timed out",
+   "EEM: The read operation timed out"
   ],
-  "updated_et": "2026-12-19 10:54 ET"
+  "updated_et": "2026-12-20 11:10 ET"
  },
  "calendar": {
   "start": "2026-12-01",
@@ -113673,7 +113693,7 @@
   "updated_et": "2026-12-16 16:34 ET",
   "stale": true
  },
- "updated_et": "2026-12-19 10:54 ET",
+ "updated_et": "2026-12-20 11:10 ET",
  "indicators": [
   {
    "key": "core_pce",
@@ -113734,156 +113754,107 @@
    }
   },
   {
-   "key": "effr",
-   "label": "Fed funds effective",
-   "series": "DFF",
+   "key": "unrate",
+   "label": "Unemployment rate",
+   "series": "UNRATE",
    "unit": "%",
-   "group": "Rates",
-   "decimals": 2,
-   "latest": 4.14,
-   "date": "2026-12-17",
-   "prior": 4.14,
-   "prior_date": "2026-12-16",
-   "change": 0.0,
+   "group": "Labor",
+   "decimals": 1,
+   "latest": 4.0,
+   "date": "2026-11-01",
+   "prior": 4.1,
+   "prior_date": "2026-10-01",
+   "change": -0.1,
    "spark": [
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.88,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    3.89,
-    4.14,
-    4.14,
-    4.14,
-    4.14,
-    4.14,
-    4.14,
-    4.14,
-    4.14
+    3.8,
+    3.7,
+    3.9,
+    3.9,
+    3.9,
+    3.9,
+    4.1,
+    4.2,
+    4.2,
+    4.1,
+    4.1,
+    4.2,
+    4.1,
+    4.0,
+    4.2,
+    4.2,
+    4.2,
+    4.3,
+    4.1,
+    4.3,
+    4.3,
+    4.4,
+    4.5,
+    4.4,
+    4.3,
+    4.4,
+    4.3,
+    4.3,
+    4.3,
+    4.2,
+    4.1,
+    4.1,
+    4.2,
+    4.1,
+    4.0
    ],
-   "source": "https://fred.stlouisfed.org/series/DFF"
+   "source": "https://fred.stlouisfed.org/series/UNRATE"
   },
   {
-   "key": "ust2",
-   "label": "2-year Treasury",
-   "series": "DGS2",
-   "unit": "%",
-   "group": "Rates",
-   "decimals": 2,
-   "latest": 4.81,
-   "date": "2026-12-17",
-   "prior": 4.71,
-   "prior_date": "2026-12-16",
-   "change": 0.1,
+   "key": "nfp",
+   "label": "Nonfarm payrolls change",
+   "series": "PAYEMS",
+   "unit": "K",
+   "group": "Labor",
+   "decimals": 0,
+   "latest": -6.0,
+   "date": "2026-11-01",
+   "prior": 144.0,
+   "prior_date": "2026-10-01",
+   "change": -150.0,
    "spark": [
-    4.71,
-    4.85,
-    4.87,
-    4.81,
-    4.92,
-    4.89,
-    4.88,
-    4.78,
-    4.83,
-    4.84,
-    4.79,
-    4.77,
-    4.75,
-    4.8,
-    4.79,
-    4.82,
-    4.77,
-    4.74,
-    4.77,
-    4.79,
-    4.81,
-    4.65,
-    4.69,
-    4.68,
-    4.7,
-    4.67,
-    4.61,
-    4.56,
-    4.59,
-    4.61,
-    4.58,
-    4.46,
-    4.51,
-    4.56,
-    4.73,
-    4.86,
-    4.88,
-    4.83,
-    4.8,
-    4.8,
-    4.76,
-    4.63,
-    4.63,
-    4.63,
-    4.61,
-    4.69,
-    4.74,
-    4.84,
-    4.86,
-    4.86,
-    4.79,
-    4.79,
-    4.83,
-    4.78,
-    4.78,
-    4.74,
-    4.72,
-    4.67,
-    4.71,
-    4.81
+    154.0,
+    175.0,
+    206.0,
+    228.0,
+    64.0,
+    78.0,
+    87.0,
+    53.0,
+    9.0,
+    155.0,
+    33.0,
+    134.0,
+    237.0,
+    -48.0,
+    42.0,
+    67.0,
+    108.0,
+    13.0,
+    -20.0,
+    64.0,
+    -70.0,
+    76.0,
+    -140.0,
+    41.0,
+    -17.0,
+    160.0,
+    -156.0,
+    214.0,
+    148.0,
+    63.0,
+    31.0,
+    -10.0,
+    186.0,
+    3.0,
+    144.0,
+    -6.0
    ],
-   "source": "https://fred.stlouisfed.org/series/DGS2"
+   "source": "https://fred.stlouisfed.org/series/PAYEMS"
   },
   {
    "key": "ust10",
@@ -114279,82 +114250,6 @@
      }
     ]
    }
-  },
-  {
-   "key": "mortgage15",
-   "label": "15-year fixed mortgage (Freddie Mac PMMS)",
-   "series": "MORTGAGE15US",
-   "unit": "%",
-   "group": "Mortgage rates",
-   "decimals": 2,
-   "latest": 6.55,
-   "date": "2026-12-17",
-   "prior": 6.51,
-   "prior_date": "2026-12-10",
-   "change": 0.04,
-   "spark": [
-    5.41,
-    5.5,
-    5.49,
-    5.54,
-    5.51,
-    5.44,
-    5.54,
-    5.47,
-    5.5,
-    5.44,
-    5.46,
-    5.38,
-    5.44,
-    5.49,
-    5.5,
-    5.44,
-    5.35,
-    5.44,
-    5.43,
-    5.5,
-    5.54,
-    5.75,
-    5.77,
-    5.74,
-    5.65,
-    5.58,
-    5.64,
-    5.72,
-    5.71,
-    5.85,
-    5.87,
-    5.79,
-    5.84,
-    5.81,
-    5.84,
-    5.79,
-    5.82,
-    5.93,
-    5.96,
-    6.04,
-    6.01,
-    5.96,
-    5.95,
-    5.98,
-    6.04,
-    6.09,
-    6.26,
-    6.42,
-    6.6,
-    6.73,
-    6.71,
-    6.68,
-    6.6,
-    6.57,
-    6.45,
-    6.66,
-    6.54,
-    6.5,
-    6.51,
-    6.55
-   ],
-   "source": "https://fred.stlouisfed.org/series/MORTGAGE15US"
   }
  ],
  "failed": [
@@ -114366,16 +114261,6 @@
   {
    "key": "core_cpi",
    "series": "CPILFENS",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "key": "unrate",
-   "series": "UNRATE",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "key": "nfp",
-   "series": "PAYEMS",
    "error": "HTTP Error 403: Forbidden"
   },
   {
@@ -114399,8 +114284,23 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
+   "key": "effr",
+   "series": "DFF",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "key": "ust2",
+   "series": "DGS2",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
    "key": "ust30",
    "series": "DGS30",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "key": "mortgage15",
+   "series": "MORTGAGE15US",
    "error": "HTTP Error 403: Forbidden"
   },
   {
