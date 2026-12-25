@@ -20291,10 +20291,6 @@
     "freq": "daily",
     "h": [
      [
-      "2025-11-19",
-      3.4625
-     ],
-     [
       "2025-11-20",
       3.4854
      ],
@@ -21252,7 +21248,7 @@
      ],
      [
       "2026-08-21",
-      4.1136
+      4.1177
      ],
      [
       "2026-08-22",
@@ -21615,6 +21611,10 @@
       4.7294
      ],
      [
+      "2026-12-02",
+      4.5826
+     ],
+     [
       "2026-12-03",
       4.6042
      ],
@@ -21675,8 +21675,8 @@
       4.5172
      ],
      [
-      "2026-12-22",
-      4.6512
+      "2026-12-21",
+      4.5686
      ],
      [
       "2026-12-23",
@@ -21685,6 +21685,10 @@
      [
       "2026-12-24",
       4.6899
+     ],
+     [
+      "2026-12-25",
+      4.7081
      ]
     ]
    },
@@ -50848,6 +50852,10 @@
       1.25
      ],
      [
+      "2026-08-12",
+      1.243
+     ],
+     [
       "2026-08-13",
       1.24
      ],
@@ -51208,12 +51216,8 @@
       1.101
      ],
      [
-      "2026-12-21",
-      1.12
-     ],
-     [
-      "2026-12-22",
-      1.147
+      "2026-12-18",
+      1.104
      ],
      [
       "2026-12-23",
@@ -55094,7 +55098,7 @@
    "MUB \u00b7 National muni: The read operation timed out (showing last saved data)",
    "EMB \u00b7 EM USD sovereign: The read operation timed out (showing last saved data)"
   ],
-  "updated_et": "2026-12-25 12:36 ET"
+  "updated_et": "2026-12-25 14:18 ET"
  },
  "vol": {
   "items": [
@@ -72966,7 +72970,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/BTC/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-25 12:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-25 14:00 ET",
     "h": [
      [
       "2025-11-20",
@@ -74570,7 +74574,7 @@
      ],
      [
       "2026-12-25",
-      61.56
+      60.44
      ]
     ]
    },
@@ -77158,7 +77162,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/ETH/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-25 12:00 ET",
+    "freq": "24/7 \u00b7 latest 2026-12-25 14:00 ET",
     "h": [
      [
       "2025-11-20",
@@ -78762,7 +78766,7 @@
      ],
      [
       "2026-12-25",
-      67.86
+      68.1
      ]
     ]
    },
@@ -82488,7 +82492,7 @@
    }
   ],
   "failed": [],
-  "updated_et": "2026-12-25 12:36 ET"
+  "updated_et": "2026-12-25 14:18 ET"
  },
  "indexes": {
   "items": [
@@ -95405,10 +95409,6 @@
      [
       "2026-07-14",
       25147.03
-     ],
-     [
-      "2026-07-15",
-      24999.53
      ],
      [
       "2026-07-16",
@@ -113587,14 +113587,14 @@
   ],
   "failed": [
    "ACWI: The read operation timed out",
-   "EEM: The read operation timed out",
-   "IWM: The read operation timed out",
-   "SPY: The read operation timed out",
    "DIA: The read operation timed out",
+   "QQQ: The read operation timed out",
+   "SPY: The read operation timed out",
    "URTH: The read operation timed out",
-   "QQQ: The read operation timed out"
+   "IWM: The read operation timed out",
+   "EEM: The read operation timed out"
   ],
-  "updated_et": "2026-12-25 12:36 ET"
+  "updated_et": "2026-12-25 14:18 ET"
  },
  "calendar": {
   "start": "2026-12-01",
@@ -113977,7 +113977,7 @@
   "updated_et": "2026-12-16 16:34 ET",
   "stale": true
  },
- "updated_et": "2026-12-25 12:36 ET",
+ "updated_et": "2026-12-25 14:18 ET",
  "indicators": [
   {
    "key": "cpi",
