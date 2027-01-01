@@ -20215,10 +20215,6 @@
     "freq": "daily",
     "h": [
      [
-      "2025-11-26",
-      3.4005
-     ],
-     [
       "2025-11-27",
       3.4101
      ],
@@ -21593,6 +21589,10 @@
      [
       "2026-12-31",
       4.7265
+     ],
+     [
+      "2027-01-01",
+      4.7277
      ]
     ]
    },
@@ -21605,10 +21605,6 @@
     "url": "https://www.cnbc.com/quotes/IT10Y-IT",
     "freq": "daily",
     "h": [
-     [
-      "2025-11-26",
-      3.3946
-     ],
      [
       "2025-11-27",
       3.4026
@@ -22519,7 +22515,7 @@
      ],
      [
       "2026-08-21",
-      4.0817
+      4.0776
      ],
      [
       "2026-08-22",
@@ -22870,10 +22866,6 @@
       4.2732
      ],
      [
-      "2026-12-01",
-      4.3716
-     ],
-     [
       "2026-12-02",
       4.3113
      ],
@@ -22892,14 +22884,6 @@
      [
       "2026-12-07",
       4.2195
-     ],
-     [
-      "2026-12-08",
-      4.189
-     ],
-     [
-      "2026-12-09",
-      4.1809
      ],
      [
       "2026-12-10",
@@ -22924,10 +22908,6 @@
      [
       "2026-12-16",
       4.1474
-     ],
-     [
-      "2026-12-17",
-      4.2129
      ],
      [
       "2026-12-18",
@@ -22958,19 +22938,15 @@
       4.3291
      ],
      [
-      "2026-12-28",
-      4.3146
-     ],
-     [
-      "2026-12-29",
-      4.3606
-     ],
-     [
       "2026-12-30",
       4.3791
      ],
      [
       "2026-12-31",
+      4.3676
+     ],
+     [
+      "2027-01-01",
       4.3676
      ]
     ]
@@ -27368,6 +27344,10 @@
      [
       "2026-12-30",
       3.72
+     ],
+     [
+      "2026-12-31",
+      3.83
      ]
     ]
    },
@@ -52385,6 +52365,10 @@
      [
       "2026-12-31",
       7.31
+     ],
+     [
+      "2027-01-01",
+      7.342
      ]
     ]
    },
@@ -52573,6 +52557,10 @@
      [
       "2026-12-31",
       7.748
+     ],
+     [
+      "2027-01-01",
+      7.771
      ]
     ]
    },
@@ -53825,6 +53813,10 @@
      [
       "2026-12-31",
       2.25
+     ],
+     [
+      "2027-01-01",
+      2.282
      ]
     ]
    },
@@ -55086,7 +55078,7 @@
    "MUB \u00b7 National muni: The read operation timed out (showing last saved data)",
    "EMB \u00b7 EM USD sovereign: The read operation timed out (showing last saved data)"
   ],
-  "updated_et": "2026-12-31 20:54 ET"
+  "updated_et": "2027-01-01 13:49 ET"
  },
  "vol": {
   "items": [
@@ -56212,10 +56204,6 @@
     "freq": "daily",
     "ticker": "VIX",
     "h": [
-     [
-      "2025-11-25",
-      18.56
-     ],
      [
       "2025-11-26",
       17.19
@@ -57343,6 +57331,10 @@
      [
       "2026-12-30",
       16.82
+     ],
+     [
+      "2026-12-31",
+      17.69
      ]
     ]
    },
@@ -65141,10 +65133,6 @@
     "ticker": "SKEW",
     "h": [
      [
-      "2025-11-25",
-      151.68
-     ],
-     [
       "2025-11-26",
       145.04
      ],
@@ -66239,6 +66227,10 @@
      [
       "2026-12-30",
       149.14
+     ],
+     [
+      "2026-12-31",
+      148.2
      ]
     ]
    },
@@ -69589,10 +69581,6 @@
     "ticker": "MOVE",
     "h": [
      [
-      "2025-11-25",
-      72.82
-     ],
-     [
       "2025-11-26",
       71.9
      ],
@@ -70659,6 +70647,10 @@
      [
       "2026-12-30",
       88.64
+     ],
+     [
+      "2026-12-31",
+      100.29
      ]
     ]
    },
@@ -71793,10 +71785,6 @@
     "ticker": "INDIAVIX",
     "h": [
      [
-      "2025-11-26",
-      11.9675
-     ],
-     [
       "2025-11-27",
       11.785
      ],
@@ -72879,6 +72867,10 @@
      [
       "2026-12-31",
       13.365
+     ],
+     [
+      "2027-01-01",
+      13.2775
      ]
     ]
    },
@@ -72890,7 +72882,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/BTC/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-31 20:00 ET",
+    "freq": "24/7 \u00b7 latest 2027-01-01 13:00 ET",
     "h": [
      [
       "2025-11-27",
@@ -74494,7 +74486,7 @@
      ],
      [
       "2027-01-01",
-      60.47
+      57.05
      ]
     ]
    },
@@ -77082,7 +77074,7 @@
     "unit": "",
     "src": "Deribit",
     "url": "https://www.deribit.com/statistics/ETH/volatility-index",
-    "freq": "24/7 \u00b7 latest 2026-12-31 20:00 ET",
+    "freq": "24/7 \u00b7 latest 2027-01-01 13:00 ET",
     "h": [
      [
       "2025-11-27",
@@ -78686,7 +78678,7 @@
      ],
      [
       "2027-01-01",
-      68.01
+      63.23
      ]
     ]
    },
@@ -82399,12 +82391,16 @@
      [
       "2026-12-30",
       3.633
+     ],
+     [
+      "2026-12-31",
+      3.421
      ]
     ]
    }
   ],
   "failed": [],
-  "updated_et": "2026-12-31 20:54 ET"
+  "updated_et": "2027-01-01 13:49 ET"
  },
  "indexes": {
   "items": [
@@ -83529,10 +83525,6 @@
     "url": "https://www.cnbc.com/quotes/.DJI",
     "h": [
      [
-      "2025-11-25",
-      47112.45
-     ],
-     [
       "2025-11-26",
       47427.12
      ],
@@ -84632,8 +84624,7 @@
       "2026-12-31",
       49520.78
      ]
-    ],
-    "live": "2026-12-31"
+    ]
    },
    {
     "key": "ixic",
@@ -85756,10 +85747,6 @@
     "url": "https://www.cnbc.com/quotes/.NDX",
     "h": [
      [
-      "2025-11-25",
-      25018.36
-     ],
-     [
       "2025-11-26",
       25236.939
      ],
@@ -86859,8 +86846,7 @@
       "2026-12-31",
       27264.361
      ]
-    ],
-    "live": "2026-12-31"
+    ]
    },
    {
     "key": "rut",
@@ -89094,10 +89080,6 @@
     "url": "https://www.cnbc.com/quotes/.SPXEW",
     "h": [
      [
-      "2025-11-25",
-      7656.36
-     ],
-     [
       "2025-11-26",
       7705.54
      ],
@@ -90197,8 +90179,7 @@
       "2026-12-31",
       8650.58
      ]
-    ],
-    "live": "2026-12-31"
+    ]
    },
    {
     "key": "nifty",
@@ -90209,10 +90190,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.NSEI",
     "h": [
-     [
-      "2025-11-26",
-      26205.3
-     ],
      [
       "2025-11-27",
       26215.55
@@ -91299,10 +91276,9 @@
      ],
      [
       "2027-01-01",
-      25309.9
+      25275.5
      ]
-    ],
-    "live": "2027-01-01"
+    ]
    },
    {
     "key": "sensex",
@@ -91313,10 +91289,6 @@
     "src": "CNBC quote data",
     "url": "https://www.cnbc.com/quotes/.BSESN",
     "h": [
-     [
-      "2025-11-26",
-      85609.51
-     ],
      [
       "2025-11-27",
       85720.38
@@ -92400,6 +92372,10 @@
      [
       "2026-12-31",
       82249.19
+     ],
+     [
+      "2027-01-01",
+      82235.17
      ]
     ]
    },
@@ -93502,7 +93478,7 @@
      ],
      [
       "2027-01-01",
-      62959.55
+      62838.0
      ]
     ],
     "live": "2027-01-01"
@@ -113411,147 +113387,20 @@
    }
   ],
   "failed": [
-   "IWM: The read operation timed out",
-   "EEM: The read operation timed out",
-   "DIA: The read operation timed out",
-   "ACWI: The read operation timed out",
    "QQQ: The read operation timed out",
+   "IWM: The read operation timed out",
+   "SPY: The read operation timed out",
+   "EEM: The read operation timed out",
+   "ACWI: The read operation timed out",
    "URTH: The read operation timed out",
-   "SPY: The read operation timed out"
+   "DIA: The read operation timed out"
   ],
-  "updated_et": "2026-12-31 20:55 ET"
+  "updated_et": "2027-01-01 13:50 ET"
  },
  "calendar": {
-  "start": "2026-12-01",
-  "end": "2027-01-31",
+  "start": "2027-01-01",
+  "end": "2027-02-28",
   "events": [
-   {
-    "date": "2026-12-01",
-    "type": "macro",
-    "title": "JOLTS",
-    "time": "10:00 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=192"
-   },
-   {
-    "date": "2026-12-03",
-    "type": "macro",
-    "title": "Jobless claims",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
-   },
-   {
-    "date": "2026-12-04",
-    "type": "macro",
-    "title": "Jobs report",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=50"
-   },
-   {
-    "date": "2026-12-09",
-    "type": "macro",
-    "title": "FOMC decision + SEP",
-    "time": "2:00 pm ET",
-    "keys": [],
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-   },
-   {
-    "date": "2026-12-10",
-    "type": "macro",
-    "title": "CPI",
-    "time": "8:30 am ET",
-    "keys": [
-     "cpi",
-     "core_cpi"
-    ],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=10"
-   },
-   {
-    "date": "2026-12-10",
-    "type": "macro",
-    "title": "Jobless claims",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
-   },
-   {
-    "date": "2026-12-15",
-    "type": "macro",
-    "title": "PPI",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=46"
-   },
-   {
-    "date": "2026-12-16",
-    "type": "macro",
-    "title": "Retail sales",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=9"
-   },
-   {
-    "date": "2026-12-17",
-    "type": "macro",
-    "title": "Jobless claims",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
-   },
-   {
-    "date": "2026-12-18",
-    "type": "macro",
-    "title": "UMich sentiment",
-    "time": "11:00 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=91"
-   },
-   {
-    "date": "2026-12-23",
-    "type": "macro",
-    "title": "GDP",
-    "time": "8:30 am ET",
-    "keys": [
-     "gdp"
-    ],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
-   },
-   {
-    "date": "2026-12-23",
-    "type": "macro",
-    "title": "PCE / income",
-    "time": "8:30 am ET",
-    "keys": [
-     "core_pce"
-    ],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
-   },
-   {
-    "date": "2026-12-24",
-    "type": "macro",
-    "title": "Jobless claims",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
-   },
-   {
-    "date": "2026-12-30",
-    "type": "macro",
-    "title": "FOMC minutes",
-    "time": "2:00 pm ET",
-    "keys": [],
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-   },
-   {
-    "date": "2026-12-31",
-    "type": "macro",
-    "title": "Jobless claims",
-    "time": "8:30 am ET",
-    "keys": [],
-    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
-   },
    {
     "date": "2027-01-07",
     "type": "macro",
@@ -113599,10 +113448,50 @@
     "time": "8:30 am ET",
     "keys": [],
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
+   },
+   {
+    "date": "2027-02-04",
+    "type": "macro",
+    "title": "Jobless claims",
+    "time": "8:30 am ET",
+    "keys": [],
+    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
+   },
+   {
+    "date": "2027-02-11",
+    "type": "macro",
+    "title": "Jobless claims",
+    "time": "8:30 am ET",
+    "keys": [],
+    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
+   },
+   {
+    "date": "2027-02-18",
+    "type": "macro",
+    "title": "Jobless claims",
+    "time": "8:30 am ET",
+    "keys": [],
+    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
+   },
+   {
+    "date": "2027-02-25",
+    "type": "macro",
+    "title": "Jobless claims",
+    "time": "8:30 am ET",
+    "keys": [],
+    "url": "https://fred.stlouisfed.org/releases/calendar?rid=180"
+   },
+   {
+    "date": "2027-02-26",
+    "type": "macro",
+    "title": "UMich sentiment",
+    "time": "10:00 am ET",
+    "keys": [],
+    "url": "https://fred.stlouisfed.org/releases/calendar?rid=91"
    }
   ],
   "notes": [
-   "Nasdaq earnings calendar failed for 44 day(s)"
+   "Nasdaq earnings calendar failed for 41 day(s)"
   ],
   "sources": [
    "FRED release calendar (BLS, BEA, Census, DOL, UMich release dates)",
@@ -113850,7 +113739,7 @@
   "updated_et": "2026-12-16 16:34 ET",
   "stale": true
  },
- "updated_et": "2026-12-31 20:55 ET",
+ "updated_et": "2027-01-01 13:50 ET",
  "indicators": [
   {
    "key": "cpi",
@@ -115049,7 +114938,7 @@
     4.0,
     4.25
    ],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "source": "https://fred.stlouisfed.org/series/DFEDTARU"
   }
  ],
